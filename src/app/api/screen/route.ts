@@ -1,9 +1,10 @@
 import { NextRequest } from 'next/server';
 import { z } from 'zod';
+import { webSearch, xai} from '@ai-sdk/xai';
 import { ADVERSE_MEDIA_PROMPT } from '@/lib/prompt';
 
 const schema = z.object({
-  names: z.array(z.string().min(1)).max(20),
+  names: z.array(z.string().min(1)).max(20)
 });
 
 export async function POST(req: NextRequest) {

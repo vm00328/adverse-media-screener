@@ -47,7 +47,7 @@ export default function Home() {
 
         <Card className="p-8">
           <Textarea
-            placeholder={`Elon Musk\nTheresa May\nVladimir Putin (Vova Putin)`}
+            placeholder={`Elon Musk\nDonald Trump\nJohn Doe (Johnie Dow)`}
             value={input}
             onChange={(e) => setInput(e.target.value)}
             className="min-h-96 font-mono text-sm"

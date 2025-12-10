@@ -17,7 +17,7 @@ export default function ResultsTable({ results }: { results: ScreeningResult[] }
         <Table>
           <TableHeader>
             <TableRow>
-              <TableHead className="w-96">Batch / Name</TableHead>
+              <TableHead className="w-96">Name</TableHead>
               <TableHead>Bad Press</TableHead>
               <TableHead className="text-center">Sources</TableHead>
               <TableHead className="text-center">Recent (5y)</TableHead>
